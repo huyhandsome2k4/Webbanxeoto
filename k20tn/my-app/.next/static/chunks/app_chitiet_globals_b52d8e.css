@@ -1,0 +1,103 @@
+/* [project]/app/chitiet/globals.css [app-client] (css) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  padding: 10px;
+  background-color: #e9ecef;
+  margin-bottom: 20px;
+}
+
+.product-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.product-header {
+  display: flex;
+  justify-content: center;
+}
+
+.product-image {
+  max-width: 100%;
+  height: auto;
+}
+
+.product-details {
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 4px 6px #0000001a;
+}
+
+.pricing-table {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.model-name {
+  text-align: left;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.price {
+  text-align: right;
+  padding: 10px;
+  color: #ff6f61;
+}
+
+.promotion {
+  background-color: gold;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.contact {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.contact-button {
+  background-color: #28a745;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.contact-button:hover {
+  background-color: #218838;
+}
+
+.contact-phone {
+  font-size: 16px;
+  color: #333;
+}
+
+.description {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #333;
+}
+
+/*# sourceMappingURL=app_chitiet_globals_b52d8e.css.map*/

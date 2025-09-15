@@ -1,0 +1,162 @@
+/* [project]/app/globals.css [app-client] (css) */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff;
+  color: #171717;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+}
+
+.logo {
+  margin-right: 10px;
+  width: auto;
+  height: 50px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.search-input {
+  padding: 10px;
+  border-radius: 25px;
+  width: 20%;
+  margin-right: 10px;
+}
+
+.search-button {
+  background-color: red;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.search-button:hover {
+  background-color: #8b0000;
+}
+
+.menu-nav {
+  width: 100%;
+  background-color: #fff;
+}
+
+.menu-list {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-list li {
+  margin: 0 15px;
+}
+
+.menu-list a {
+  color: #000;
+  text-transform: uppercase;
+  font-weight: bold;
+  padding: 10px;
+  display: block;
+  text-align: center;
+  text-decoration: none;
+}
+
+.menu-list a:hover {
+  color: red;
+}
+
+.discount-button {
+  background-color: red;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.discount-button:hover {
+  background-color: #8b0000;
+}
+
+.header-title {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #fff;
+  margin-top: 20px;
+}
+
+.header-subtitle {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #000;
+  margin-top: 10px;
+}
+
+.product-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.product-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  background-color: #fff;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px #0000001a;
+}
+
+.product-img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.product-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.product-price {
+  color: red;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.product-details {
+  margin-top: 5px;
+  font-size: 1rem;
+}
+
+.product-button {
+  background-color: red;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.product-button:hover {
+  background-color: #8b0000;
+}
+
+/*# sourceMappingURL=app_globals_b52d8e.css.map*/

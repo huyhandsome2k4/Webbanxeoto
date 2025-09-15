@@ -1,0 +1,238 @@
+/* Định nghĩa chung cho trang đăng nhập */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f5f5f5; /* Màu nền nhạt cho trang */
+  }
+  
+  .login-form {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    padding: 40px;
+    box-sizing: border-box;
+    text-align: center;
+  
+    h2 {
+      font-size: 24px;
+      color: #333;
+      margin-bottom: 20px;
+    }
+  
+    /* Hiển thị thông báo lỗi */
+    .error-message {
+      color: #d9534f;
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+  
+    form {
+      display: flex;
+      flex-direction: column;
+  
+      div {
+        margin-bottom: 20px;
+  
+        label {
+          font-size: 14px;
+          font-weight: 500;
+          color: #333;
+          display: block;
+          margin-bottom: 5px;
+        }
+  
+        input {
+          width: 100%;
+          padding: 10px;
+          border: 1px solid #ddd;
+          border-radius: 5px;
+          font-size: 14px;
+          outline: none;
+          transition: border 0.3s ease;
+          
+          &:focus {
+            border: 1px solid #007bff;
+          }
+        }
+      }
+  
+      button {
+        padding: 12px;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+  
+        &:hover {
+          background-color: #0056b3;
+        }
+  
+        &:disabled {
+          background-color: #b0c4de;
+          cursor: not-allowed;
+        }
+      }
+    }
+  
+    p {
+      font-size: 14px;
+      color: #777;
+      margin-top: 20px;
+  
+      a {
+        color: #007bff;
+        text-decoration: none;
+      }
+  
+      a:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+  
+  /* Thêm các hiệu ứng khi hover vào các phần tử */
+  button:hover,
+  input:focus {
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+  }
+  
+
+
+
+/* ĐĂNG KÝ
+  /* Định nghĩa chung cho trang đăng ký */
+.signup-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f5f5f5; /* Màu nền nhạt cho trang */
+  }
+  
+  .signup-form {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    padding: 40px;
+    box-sizing: border-box;
+    text-align: center;
+  
+    h2 {
+      font-size: 24px;
+      color: #333;
+      margin-bottom: 20px;
+    }
+  
+    /* Hiển thị thông báo lỗi */
+    .error-message {
+      color: #d9534f;
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+  
+    form {
+      display: flex;
+      flex-direction: column;
+  
+      div {
+        margin-bottom: 20px;
+  
+        label {
+          font-size: 14px;
+          font-weight: 500;
+          color: #333;
+          display: block;
+          margin-bottom: 5px;
+        }
+  
+        input, select {
+          width: 100%;
+          padding: 10px;
+          border: 1px solid #ddd;
+          border-radius: 5px;
+          font-size: 14px;
+          outline: none;
+          transition: border 0.3s ease;
+  
+          &:focus {
+            border: 1px solid #007bff;
+          }
+        }
+      }
+  
+      button {
+        padding: 12px;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+  
+        &:hover {
+          background-color: #0056b3;
+        }
+  
+        &:disabled {
+          background-color: #b0c4de;
+          cursor: not-allowed;
+        }
+      }
+    }
+  
+    p {
+      font-size: 14px;
+      color: #777;
+      margin-top: 20px;
+  
+      a {
+        color: #007bff;
+        text-decoration: none;
+      }
+  
+      a:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+  
+  /* Các hiệu ứng khi hover vào các phần tử */
+  button:hover,
+  input:focus,
+  select:focus {
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+  }
+  
+  /* Phân biệt giữa trang đăng nhập và đăng ký */
+  .signup-header {
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  /* Đăng ký liên kết với đăng nhập */
+  .signup-switch {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #007bff;
+  
+    a {
+      color: #007bff;
+      text-decoration: none;
+    }
+  
+    a:hover {
+      text-decoration: underline;
+    }
+  }
+  
